@@ -1,0 +1,15 @@
+/target/
+/.mvn/apache-maven-*/
+/.mvn/.maven-bootstrap.*/
+/.mvn/*.tar.gz
+/.idea/
+*.iml
+.DS_Store
+/.finance/
+/personal-finance-data/
+/accounts.json
+/data/
+/reports/
+/exports/
+/wallet.json
+*.tmp
